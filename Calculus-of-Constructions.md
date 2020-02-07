@@ -23,3 +23,7 @@ The calculus of constructions has five kinds of objects:
 1. large types, which are the types of predicates (P is an example of a large type);
 1. T itself, which is the type of large types.
 
+**Judgments**
+The calculus of constructions allows proving typing judgments:
+
+    [[https://github.com/rpi-alpaca/logic/blob/master/wiki-images/calculus/1.svg|alt=octocat]]
