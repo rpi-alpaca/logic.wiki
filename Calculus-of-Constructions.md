@@ -1,3 +1,5 @@
+THIS ARTICLE IS WIP
+
 The following is a condensed description of the Calculus of Constructions (Source: https://en.wikipedia.org/wiki/Calculus_of_constructions).
 
 The Calculus of Constructions is a type of lambda calculus.
@@ -26,4 +28,4 @@ The calculus of constructions has five kinds of objects:
 **Judgments**
 The calculus of constructions allows proving typing judgments:
 
-    [[https://github.com/rpi-alpaca/logic/blob/master/wiki-images/calculus/1.png|alt=octocat]]
+[[https://github.com/rpi-alpaca/logic/blob/master/wiki-images/calculus/1.png|alt=octocat]]
