@@ -34,6 +34,7 @@ Below is a summary of the cases the Shunting-Yard Algorithm handles for each cha
 * Overall, this process signifies that we have dealt with a sub-expression (i.e., expression starting with "(" and ending with ")"). 
 
 Here is an example to demonstrate the algorithm in action.
+
 **Example:** (1 - (2 + 3)) * 4
 
 **Iteration #1:** Add ( To The Current Stack
