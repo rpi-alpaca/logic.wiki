@@ -29,7 +29,7 @@ Below is a summary of the cases the Shunting-Yard Algorithm handles for each cha
 **Case 4:** Current Character = ")"
 
 * In this case, we DO NOT simply push the character to the Current Stack.
-* With the ")", we must pop off all characters from the Current Stack until we reach a "(". 
+* With the ")", we must pop off all characters from the Current Stack and push them onto the Output Queue until we reach a "(". 
 * If we reach a "(", we ought to now remove it from the Current Stack. 
 * Overall, this process signifies that we have dealt with a sub-expression (i.e., expression starting with "(" and ending with ")"). 
 
