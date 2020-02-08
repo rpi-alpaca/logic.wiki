@@ -33,7 +33,8 @@ Below is a summary of the cases the Shunting-Yard Algorithm handles for each cha
 * If we reach a "(", we ought to now remove it from the Current Stack. 
 * Overall, this process signifies that we have dealt with a sub-expression (i.e., expression starting with "(" and ending with ")"). 
 
-Example: (1 - (2 + 3)) * 4
+Here is an example to demonstrate the algorithm in action.
+**Example:** (1 - (2 + 3)) * 4
 
 **Iteration #1:** Add ( To The Current Stack
 
@@ -109,4 +110,4 @@ Output Queue: 1 2 3 + - 4 *
 
 **Final Output Queue:**  1 2 3 + - 4 *  
 
-All in all, with respect to the ALPACA Logic Engine Project and most situations dealing with Expression Parsing, the main motivation for the Shunting-Yard Algorithm is due to the fact that once an expression is in Reverse Polish Notation, it can easily be converted into a Expression Tree which is great for storing/evaluating/traversing expressions. On top of this, unlike our current recursive parsing implementation taking O(n log n) Time, the Shunting-Yard Algorithm examines each character only once, leading to an efficient, and most optimal O(n) Time.    
+All in all, with respect to the ALPACA Logic Engine Project and most situations dealing with Expression Parsing, the main motivation for the Shunting-Yard Algorithm is due to the fact that once an expression is in Reverse Polish Notation, it can easily be converted into a Expression Tree which is great for storing/evaluating/traversing expressions. On top of this, unlike our current recursive parsing implementation taking O(_n log n_) Time, the Shunting-Yard Algorithm examines each character only once, leading to an efficient, and most optimal O(_n_) Time.    
