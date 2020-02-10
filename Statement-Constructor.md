@@ -14,14 +14,11 @@ S -> A or B or C or Hello
 As an example, consider A and B or C.
 1) S 
 Transform this S into (S) | (S)
-
 2) (S) | (S)
 Transform the first S into (S) & (S)
-
 3) ((S) & (S)) | (S) 
 Transform the S's into their respective variables
-
-4) ((A) & (B)) | (C)`
+4) ((A) & (B)) | (C)
 
 Given the above string, the statement constructor will parse this into
 a tree with the root containing '|', its left holding a node with '&', etc.
