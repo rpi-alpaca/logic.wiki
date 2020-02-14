@@ -7,8 +7,8 @@ The Java code appears to call the Rust code; Java is definitely used for the fro
 
 
 **The main folders of interest for our project are the following:**
-* proof-client - Contains the client side module of the Aris Proof system. proof-client calls libaris; libaris is the underlying logic engine.
-* libaris - Contains a logic software library used by Aris Proof. The Rust code which powers the logic backend is contained here. 
+* proof-client - Contains the client side module of the Aris Proof system (essentially, this is the frontend). proof-client calls libaris; libaris is the underlying logic engine. 
+* libaris - Contains a logic software library used by Aris Proof (essentially, this is the backend). The Rust code which powers the logic backend is contained here. 
 
 
 WIP....
