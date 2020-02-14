@@ -54,11 +54,16 @@ If [[https://github.com/rpi-alpaca/logic/blob/master/wiki-images/calculus/4.png|
 5. [[https://github.com/rpi-alpaca/logic/blob/master/wiki-images/calculus/10.png|alt=octocat]]
 
 **Logical Operators**
+
 [[https://github.com/rpi-alpaca/logic/blob/master/wiki-images/calculus/11.png|alt=octocat]]
 
 **Data Types**
+
 Booleans: [[https://github.com/rpi-alpaca/logic/blob/master/wiki-images/calculus/12.png|alt=octocat]]
+
 Naturals: [[https://github.com/rpi-alpaca/logic/blob/master/wiki-images/calculus/13.png|alt=octocat]]
+
 Product A x B: [[https://github.com/rpi-alpaca/logic/blob/master/wiki-images/calculus/14.png|alt=octocat]]
+
 Disjoint union A + B: [[https://github.com/rpi-alpaca/logic/blob/master/wiki-images/calculus/15.png|alt=octocat]]
 
