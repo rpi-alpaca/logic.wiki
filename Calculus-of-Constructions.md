@@ -1,6 +1,6 @@
-The following is a condensed description of the Calculus of Constructions (Source: https://en.wikipedia.org/wiki/Calculus_of_constructions).
-
 The Calculus of Constructions is a type of lambda calculus. As such, it hard to understand for people who are unfamiliar with lambda calculus (which constitutes the vast majority of our team), and there are not many good resource for learning it. I also believe that at this early stage of our project, it would be overkill to implement it right now; thus, I do not recommend that we adopt the Calculus of Constructions in our application. Nevertheless, I have documented the basics of this system below.
+
+The following is a condensed description of the Calculus of Constructions (Source: https://en.wikipedia.org/wiki/Calculus_of_constructions).
 
 **Terms**
 
