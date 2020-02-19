@@ -8,9 +8,9 @@ The code for Aris is located at https://github.com/Bram-Hub/Aris and is written 
 
 The main code which deals with implementing first order logic seems to be at https://github.com/Bram-Hub/Aris/tree/master/libaris/src/main/java/edu/rpi/aris
 
-Proving seems to happen in Rule... 
+The rules used for first order logic proofs appear to be defined in https://github.com/Bram-Hub/Aris/blob/master/libaris/src/main/rust/src/rules.rs .
 
-Aris contains code to convert a sentence string into Polish notation: https://github.com/Bram-Hub/Aris/blob/master/libaris/src/main/java/edu/rpi/aris/proof/SentenceUtil.java . Perhaps this will help us with the shunting yard algorithm?
+Also of note: Aris contains code to convert a sentence string into Polish notation: https://github.com/Bram-Hub/Aris/blob/master/libaris/src/main/java/edu/rpi/aris/proof/SentenceUtil.java . Perhaps this will help us with the shunting yard algorithm?
 
 
 WIP....
