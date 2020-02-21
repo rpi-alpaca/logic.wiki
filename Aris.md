@@ -6,7 +6,7 @@ The code for Aris is located at https://github.com/Bram-Hub/Aris and is written 
 * proof-client - Contains the client side module of the Aris Proof system (essentially, this is the frontend). proof-client calls libaris; libaris is the underlying logic engine. 
 * libaris - Contains a logic software library used by Aris Proof (essentially, this is the backend). The Rust code which powers the logic backend is contained here. 
 
-The main code which deals with implementing first order logic seems to be at https://github.com/Bram-Hub/Aris/tree/master/libaris/src/main/java/edu/rpi/aris
+The main code which deals with implementing first order logic is contained within https://github.com/Bram-Hub/Aris/tree/master/libaris/src/main/java/edu/rpi/aris
 
 The rules used for first order logic proofs appear to be defined in https://github.com/Bram-Hub/Aris/blob/master/libaris/src/main/rust/src/rules.rs .
 
