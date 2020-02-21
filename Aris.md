@@ -8,7 +8,7 @@ The code for Aris is located at https://github.com/Bram-Hub/Aris and is written 
 
 The main code which deals with implementing first order logic is contained within https://github.com/Bram-Hub/Aris/tree/master/libaris/src/main/java/edu/rpi/aris
 
-More specifically, the file that handles the logic of verifying various first order logic rules (such as or elimination, and introduction, etc) are located in https://github.com/Bram-Hub/Aris/blob/master/libaris/src/main/rust/src/rules.rs .
+More specifically, the file that handles the logic of verifying various first order logic rules (such as or elimination, and introduction, etc) are located starting from line 320 at https://github.com/Bram-Hub/Aris/blob/master/libaris/src/main/rust/src/rules.rs .
 
 Expressions are represented using a Rust enum at https://github.com/Bram-Hub/Aris/blob/master/libaris/src/main/rust/src/expression.rs . This allows Expressions to represent contradition, tautology, or expressions using unary, binary, and associative operators, as well as quantifiers.
 
