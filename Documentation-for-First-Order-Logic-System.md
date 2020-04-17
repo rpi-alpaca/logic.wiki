@@ -1,0 +1,1 @@
+The first order logic proof system currently resides in the `first-order-logic` branch of this repository. All relevant files are located in the `first-order` folder.
