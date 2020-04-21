@@ -1,4 +1,4 @@
-The first order logic proof system currently resides in the `first-order-logic` branch of this repository. All relevant files are located in the `first-order` folder.
+The first order logic proof system currently resides in the `first-order-logic` branch of this repository. All relevant files are located in the `first-order` folder. In addition, the `first-order-negation` branch contains code for negation introduction and elimination, and the `ConditionalElim` branch contains code for conditional elimination.
 
 # Files within the first-order folder
 
