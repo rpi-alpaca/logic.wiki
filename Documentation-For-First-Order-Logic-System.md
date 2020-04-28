@@ -33,6 +33,7 @@ Note: NOT Introduction Rule needs to be further reviewed to account for seeing i
 
 Now, we will describe an overview of the implementation for the currently supported rules:
 1. AND Introduction Rule: Currently AND Introduction Rule makes use of the Recursive isSubtree() Helper Function To Determine If The Current & Statement's Left + Right Children Are Exactly The Same As The Justification Statements. Also, the current implementation makes use of the common accepted rule of AND Introduction Rule which is that there can only be at most two justification statements.
+2. Conditional Elimination Rule: The Conditional Elimination takes in two justification statements. It figures out which one has the conditional, and makes sure that the antecedent of the conditional matches the other justification statement. Similarly, it takes the consequent of the conditional and makes sure it matches with the current statement. Currently, the Conditional Elimination Rule compares trees using their getString() methods, as it was implemented before the isSubtree() helper function. However, it would still function if changed to be consistent with And Introduction.
 
 
 To add "children" statements to your Proof (i.e., statements that support your Final Conclusion), use the addChild(c) function where c is a FirstOrderTree Object representing the expression.
