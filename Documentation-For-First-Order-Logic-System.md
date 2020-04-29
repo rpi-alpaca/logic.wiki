@@ -28,7 +28,7 @@ To set the justification for your proof, call the changeJustification(j) functio
 
 Forall Introduction/Elimination and Exists Introduction/Elimination are not yet supported. However, we do plan to support them as this is part of First Order Logic.
 
-As of right now, AND Introduction Rule, NOT Introduction Rule, NOT Elimination Rule, Conditional Elimination Rule are initially implemented. 
+As of right now, AND Introduction Rule, AND Elimination Rule, Conditional Elimination Rule, OR Introduction Rule, NOT Introduction Rule, NOT Elimination Rule are initially implemented. 
 Note: NOT Introduction Rule needs to be further reviewed to account for seeing if statements correctly "follow" from other statements.
 
 Now, we will describe an overview of the implementation for the currently supported rules:
